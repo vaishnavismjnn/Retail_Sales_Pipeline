@@ -1,0 +1,56 @@
+
+from pathlib import Path
+import pandas as pd
+
+# Project directory
+PROJECT_DIR = Path(r"D:\Retail_Sales_Pipeline").resolve().parent.parent
+
+# Raw dataset path
+file_path = r"D:\Retail_Sales_Pipeline\data\raw\Online Retail.xlsx"
+
+# Read Excel file
+df = pd.read_excel(file_path)
+
+# 1. Display first 5 records
+print("\nFirst 5 Records:")
+print(df.head())
+
+# 2. Dataset dimensions
+print("\nDataset Shape:")
+print(df.shape)
+
+# 3. Column names
+print("\nColumn Names:")
+print(df.columns.tolist())
+
+# 4. Dataset information
+print("\nDataset Information:")
+df.info()
+
+# 5. Missing values
+print("\nMissing Values:")
+print(df.isnull().sum())
+
+# 6. Duplicate records
+print("\nDuplicate Records:")
+print(df.duplicated().sum())
+
+# 7. Unique values in each column
+print("\nUnique Values:")
+print(df.nunique())
+
+# 8. Negative quantity records
+print("\nNegative Quantity Records:")
+print((df["Quantity"] < 0).sum())
+
+# 9. Zero price records
+print("\nZero Price Records:")
+print((df["UnitPrice"] == 0).sum())
+
+# 10. Negative price records
+print("\nNegative Price Records:")
+print((df["UnitPrice"] < 0).sum())
+
+# 11. Cancellation invoices
+print("\nCancellation Invoices:")
+print(df["InvoiceNo"].astype(str).str.startswith("C").sum())
