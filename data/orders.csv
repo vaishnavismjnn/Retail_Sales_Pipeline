@@ -1,0 +1,11 @@
+order_id,customer_id,product,category,quantity,price,region,order_date
+1001,C101,Laptop,Electronics,2,45000,Bangalore,2026-12-01
+1002,C102,Mouse,Accessories,3,500,Mysore,2026-12-01
+1003,C103,Keyboard,Accessories,2,1200,Bangalore,2026-12-02
+1004,C104,Mobile,Electronics,1,25000,Mangalore,2026-12-02
+1005,C101,Headphones,Accessories,2,1500,Bangalore,2026-12-03
+1006,C105,Monitor,Electronics,1,12000,Mysore,2026-12-03
+1007,C106,Laptop,Electronics,1,45000,Hubli,2026-12-04
+1008,C102,Mouse,Accessories,5,500,Mysore,2026-12-04
+1009,C107,Mobile,Electronics,2,25000,Bangalore,2026-12-04
+1010,C108,Keyboard,Accessories,1,1200,Mangalore,2026-12-05
