@@ -1,11 +1,17 @@
+
+# Environment variables
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
 # Raw and processed datasets
 data/raw/
 data/processed/
 
-# Python cache
-__pycache__/
-*.pyc
-
-# Environment files
-.env
-venv/
+# Logs
+logs/
