@@ -1,5 +1,19 @@
-
+import importlib.util
+import logging
 from pathlib import Path
+
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+
+LOGGING_FILE = PROJECT_DIR / "logs" / "logging_setup.py"
+
+spec = importlib.util.spec_from_file_location(
+    "logging_setup", LOGGING_FILE
+)
+
+logging_setup = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(logging_setup)
+
+logger = logging_setup.get_logger(__name__)
 import pandas as pd
 
 # Project directory
@@ -85,3 +99,22 @@ product_revenue.to_csv(output_dir / "product_revenue.csv", index=False)
 monthly_revenue.to_csv(output_dir / "monthly_revenue.csv", index=False)
 
 print("\nAll transformation outputs saved successfully.")
+logger.info("Data transformation started")
+
+logger.info("Cleaned dataset loaded successfully")
+
+logger.info("Sales and returns separated")
+
+logger.info("Total sales revenue calculated")
+
+logger.info("Invoice revenue aggregation completed")
+
+logger.info("Country revenue aggregation completed")
+
+logger.info("Product revenue aggregation completed")
+
+logger.info("Monthly revenue aggregation completed")
+
+logger.info("Transformation output files saved")
+
+logger.info("Data transformation completed successfully")

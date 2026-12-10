@@ -1,5 +1,19 @@
-
+import importlib.util
+import logging
 from pathlib import Path
+
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+
+LOGGING_FILE = PROJECT_DIR / "logs" / "logging_setup.py"
+
+spec = importlib.util.spec_from_file_location(
+    "logging_setup", LOGGING_FILE
+)
+
+logging_setup = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(logging_setup)
+
+logger = logging_setup.get_logger(__name__)
 import pandas as pd
 
 # Project directory
@@ -76,3 +90,28 @@ print(df["TransactionType"].value_counts())
 
 print("\nCleaned dataset saved at:", cleaned_file)
 print("Invalid records saved at:", invalid_file)
+
+logger.info("Data cleaning started")
+
+# After reading dataset
+logger.info("Dataset loaded. Rows: %s", len(df))
+
+# After removing duplicates
+logger.info("Duplicates removed. Rows remaining: %s", len(df))
+
+# After handling missing descriptions
+logger.info("Missing descriptions handled")
+
+# After CustomerID conversion
+logger.info("CustomerID conversion completed")
+
+# After identifying invalid records
+logger.info("Invalid records identified: %s", len(invalid_records))
+
+# After calculating LineAmount
+logger.info("LineAmount calculation completed")
+
+# After saving CSV files
+logger.info("Cleaned dataset and invalid records saved")
+
+logger.info("Data cleaning completed successfully")

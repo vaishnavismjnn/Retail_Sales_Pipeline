@@ -1,5 +1,19 @@
-
+import importlib.util
+import logging
 from pathlib import Path
+
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+
+LOGGING_FILE = PROJECT_DIR / "logs" / "logging_setup.py"
+
+spec = importlib.util.spec_from_file_location(
+    "logging_setup", LOGGING_FILE
+)
+
+logging_setup = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(logging_setup)
+
+logger = logging_setup.get_logger(__name__)
 import pandas as pd
 
 # Project directory
@@ -82,3 +96,16 @@ report_file.parent.mkdir(parents=True, exist_ok=True)
 report.to_csv(report_file, index=False)
 
 print("\nQuality report saved successfully.")
+logger.info("Data quality checks started")
+
+logger.info("Cleaned dataset loaded for validation")
+
+logger.info("Missing value checks completed")
+
+logger.info("Duplicate checks completed")
+
+logger.info("LineAmount validation completed")
+
+logger.info("Data quality report generated")
+
+logger.info("Data quality checks completed successfully")
