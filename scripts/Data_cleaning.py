@@ -16,12 +16,12 @@ spec.loader.exec_module(logging_setup)
 logger = logging_setup.get_logger(__name__)
 import pandas as pd
 
-# Project directory
-PROJECT_DIR = Path(r"D:\Retail_Sales_Pipeline").resolve().parent.parent
+
+
 
 # File paths
-raw_file = r"D:\Retail_Sales_Pipeline\data\raw\Online Retail.xlsx"
-processed_dir =Path( r"D:\Retail_Sales_Pipeline\data\processed")
+raw_file = PROJECT_DIR / "data" / "raw" / "Online Retail.xlsx"
+processed_dir = PROJECT_DIR / "data" / "processed"
 
 # Create processed folder if it does not exist
 processed_dir.mkdir(parents=True, exist_ok=True)

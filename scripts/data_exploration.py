@@ -21,7 +21,8 @@ logger = logging_setup.get_logger(__name__)
 
 
 # Raw dataset path
-file_path = r"D:\Retail_Sales_Pipeline\data\raw\Online Retail.xlsx"
+# Raw dataset path
+file_path = PROJECT_DIR / "data" / "raw" / "Online Retail.xlsx"
 
 # Read Excel file
 df = pd.read_excel(file_path)

@@ -1,0 +1,10 @@
+Check,Issue_Count
+Missing InvoiceNo,0
+Missing StockCode,0
+Zero Quantity,0
+Negative UnitPrice,0
+Duplicate Records,0
+Missing InvoiceDate,0
+Missing Country,0
+Missing CustomerID,135035
+LineAmount Mismatches,0

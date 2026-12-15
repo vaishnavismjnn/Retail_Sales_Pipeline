@@ -17,11 +17,11 @@ logger = logging_setup.get_logger(__name__)
 import pandas as pd
 
 # Project directory
-PROJECT_DIR =  Path(r"D:\Retail_Sales_Pipeline").resolve().parent.parent
+
 
 # Input and output paths
-input_file =Path(r"D:\Retail_Sales_Pipeline\data\processed\cleaned_retail_data.csv")
-output_dir = Path(r"D:\Retail_Sales_Pipeline\data\processed")
+input_file = PROJECT_DIR / "data" / "processed" / "cleaned_retail_data.csv"
+output_dir = PROJECT_DIR / "data" / "processed"
 
 # Read cleaned dataset
 df = pd.read_csv(input_file)

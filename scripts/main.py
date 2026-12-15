@@ -13,7 +13,8 @@ SCRIPTS = {
     "quality": "data quality.py",
     "loading": "load_data_topostgersql.py",
     "parquet": "parquet_processing.py",
-    "s3_upload": "upload_to_s3.py"
+    "s3_upload": "upload_to_s3.py",
+    "warehouse": "warehouse_load.py"
 }
 
 parser = argparse.ArgumentParser(
