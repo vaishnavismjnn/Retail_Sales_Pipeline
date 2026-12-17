@@ -1,0 +1,8 @@
+{
+    "added_columns": [
+        "Discount",
+        "Payment_Method"
+    ],
+    "removed_columns": [],
+    "modified_columns": {}
+}

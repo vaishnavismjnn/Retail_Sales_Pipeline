@@ -1,0 +1,15 @@
+{
+    "InvoiceNo": "str",
+    "StockCode": "str",
+    "Description": "str",
+    "Quantity": "int64",
+    "InvoiceDate": "str",
+    "UnitPrice": "float64",
+    "CustomerID": "float64",
+    "Country": "str",
+    "TransactionType": "str",
+    "IsZeroPrice": "bool",
+    "LineAmount": "float64",
+    "Discount": "float64",
+    "Payment_Method": "float64"
+}

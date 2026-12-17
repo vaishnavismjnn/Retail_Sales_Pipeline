@@ -1,0 +1,14 @@
+{
+    "v2": {
+        "description": "Updated retail dataset with Discount and Payment_Method",
+        "columns": 13,
+        "schema_file": "schema_v2.json",
+        "registered_at": "2026-12-17T16:39:07.664348"
+    },
+    "v1": {
+        "description": "Original retail dataset with 11 columns",
+        "columns": 11,
+        "schema_file": "schema_v1.json",
+        "registered_at": "2026-12-17T16:39:07.648441"
+    }
+}
